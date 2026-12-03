@@ -1,0 +1,10 @@
+---
+pagination:
+  data: site.pages
+  size: 1
+  alias: view
+permalink: "{{ view.url }}"
+eleventyComputed:
+  title: "{{ view.title }}"
+  layout: "{{ view.layout }}"
+---

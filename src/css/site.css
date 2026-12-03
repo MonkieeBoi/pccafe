@@ -353,7 +353,11 @@ html[data-mirror="on"] .m {
 
 details {
     interpolate-size: allow-keywords;
-    margin-left: 5px;
+    padding: 5px;
+}
+
+summary {
+    cursor: pointer;
 }
 
 summary svg {

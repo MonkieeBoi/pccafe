@@ -1,0 +1,22 @@
+[
+  { "slug": "IJLO", "title": "IJLO", "category": "no T + Even L/J" },
+  { "slug": "IJLS", "title": "IJLS", "category": "no T + Even L/J" },
+  { "slug": "JLSZ", "title": "JLSZ", "category": "no T + Even L/J" },
+  { "slug": "JLOS", "title": "JLOS", "category": "no T + Even L/J" },
+  { "slug": "IOSZ", "title": "IOSZ", "category": "no T + Even L/J" },
+
+  { "slug": "TIJL", "title": "TIJL", "category": "T + Even L/J" },
+  { "slug": "TJLO", "title": "TJLO", "category": "T + Even L/J" },
+  { "slug": "TJLS", "title": "TJLS", "category": "T + Even L/J" },
+  { "slug": "TIOS", "title": "TIOS", "category": "T + Even L/J" },
+  { "slug": "TISZ", "title": "TISZ", "category": "T + Even L/J" },
+  { "slug": "TOSZ", "title": "TOSZ", "category": "T + Even L/J" },
+
+  { "slug": "TIJO", "title": "TIJO", "category": "T + Odd L/J" },
+  { "slug": "TIJS", "title": "TIJS", "category": "T + Odd L/J" },
+  { "slug": "TIJZ", "title": "TIJZ", "category": "T + Odd L/J" },
+  { "slug": "TJOS", "title": "TJOS", "category": "T + Odd L/J" },
+  { "slug": "TJOZ", "title": "TJOZ", "category": "T + Odd L/J" },
+  { "slug": "TJSZ", "title": "TJSZ", "category": "T + Odd L/J" },
+  { "slug": "TTJL", "title": "TTJL" }
+]

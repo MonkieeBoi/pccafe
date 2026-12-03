@@ -1,0 +1,24 @@
+---
+layout: base.njk
+---
+{% set d = view.data %}
+
+<h1>{{ view.title }}</h1>
+
+<style>
+  li {
+    font-size: 1.2em;
+  }
+</style>
+
+<ul>
+  {% for g in d.groups %}
+    <li>{% rawLabel g.name %}
+      <ul>
+        {% for sub in g.subs %}
+          <li><a href="/2/{{ sub.slug }}/">{% label sub.title %}</a></li>
+        {% endfor %}
+      </ul>
+    </li>
+  {% endfor %}
+</ul>

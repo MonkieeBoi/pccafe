@@ -1,7 +1,9 @@
 ---
 layout: base.njk
 ---
-<h1 data-rangefind-body data-rangefind-meta="title">{{ section.title }}</h1>
+{% set d = view.data %}
+
+<h1 data-rangefind-body data-rangefind-meta="title">{{ view.title }}</h1>
 
 {% set pieces = ["T", "I", "J", "L", "O", "S", "Z"] %}
 <table style="font-size: 1.5em;">
@@ -17,7 +19,7 @@ layout: base.njk
         <th>{% rawLabel r %}</th>
         {% for c in pieces %}
           <td>
-            {% for sub in section.subsections %}
+            {% for sub in d.metadata %}
               {% if sub.slug == c + r %}
                 <a href="#{{ sub.slug }}">{% rawLabel sub.title %}</a>
               {% endif %}
@@ -30,18 +32,15 @@ layout: base.njk
 </table>
 <br>
 
-
-{% for sub in section.subsections %}
+{% for sub in d.metadata %}
     <hr>
-    <h2 id="{{ sub.slug }}" style="scroll-margin-top: 4rem;"><a href="/{{ section.slug }}/{{ sub.slug }}/">{% rawLabel sub.title %}</a> Last ({{ sub.per | round(3) }}%)</h2>
+    <h2 id="{{ sub.slug }}" style="scroll-margin-top: 4rem;">{% rawLabel sub.title %} Last ({{ sub.per | round(3) }}%)</h2>
     <div class="entry-grid">
-        {% for e in entries %}
-            {% if e.section == section.slug and e.subsection == sub.slug %}
-                <section>
-                    <h3>{{ e.per | round(2) }}%</h3>
-                    {% rawFumen e.fumen %}
-                </section>
-            {% endif %}
+        {% for e in sub.entries %}
+            <section>
+                <h3>{{ e.per | round(2) }}%</h3>
+                <a href="/1/setup/{{ e.setupId }}/">{% rawFumen e.fumen %}</a>
+            </section>
         {% endfor %}
     </div>
     <br>

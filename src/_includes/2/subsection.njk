@@ -1,0 +1,35 @@
+---
+layout: base.njk
+---
+{% set d = view.data %}
+
+<h1 class="hidden" data-rangefind-body data-rangefind-meta="title">{% normal_label d.sub.title %} 2nd</h1>
+<h1>{% label d.sub.title %} 2nd</h1>
+<br>
+
+<div class="entry-grid">
+{% for title, items in d.entries | withTag("normal") | groupby("title") %}
+    <section class="entry-card">
+        <h2>{% label title %}</h2>
+        {% for e in items %}
+            {% if e.setup %}
+                <div>{% fumen e.setup %}</div>
+            {% endif %}
+            {% if e.comment %}
+                <p class="comment">{% label e.comment %}</p>
+            {% endif %}
+            {% solves e.solves %}
+        {% endfor %}
+    </section>
+{% endfor %}
+</div>
+
+{% for e in d.entries | withTag("oqb") %}
+    <hr>
+    <h2>{% label e.title %}</h2>
+    {% for t in e.trees %}
+        <div class="scroll-x">
+            {% tree t %}
+        </div>
+    {% endfor %}
+{% endfor %}

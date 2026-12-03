@@ -1,0 +1,23 @@
+---
+layout: base.njk
+noSearch: true
+---
+{% set d = view.data %}
+
+<h1>1st</h1>
+
+{% for f in d.setup.fumens %}
+  {% for p in f | fumenPages %}
+    {% rawFumen f, {page: p} %}
+  {% endfor %}
+{% endfor %}
+
+<h2>Used by</h2>
+<ul>
+  {% for u in d.setup.uses %}
+    <li>
+      <a href="/1/#{{ u.subsection }}">{% rawLabel u.subsection %}</a>
+      {{ u.per | round(2) }}%
+    </li>
+  {% endfor %}
+</ul>

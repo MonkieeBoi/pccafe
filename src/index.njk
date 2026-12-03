@@ -11,7 +11,7 @@ noSearch: true
 
 <h1>{{ title }}</h1>
 
-{% for s in sections %}
+{% for s in site.sections %}
   <h2><a href="/{{ s.slug }}/">{{ s.title }}</a></h2>
 
   {% set cats = [] %}
