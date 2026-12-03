@@ -98,8 +98,22 @@ export function fumenPageCount(input) {
 
 const ICON = `<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" fill="currentColor"/><path d="m14.5 11.5 2 2 3.5-4" stroke="var(--bg, #fff)"/></svg>`;
 
+const COPY_ICON = `<svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 3.5v-1a1 1 0 0 0-1-1h-7a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h1"/></svg>`;
+
+const esc = (s) =>
+  String(s)
+    .replace(/&/g, "&amp;")
+    .replace(/"/g, "&quot;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+
+const COPY_ONCLICK =
+  "event.preventDefault();event.stopPropagation();" +
+  "navigator.clipboard.writeText(this.dataset.fumen).then(()=>{" +
+  "this.classList.remove('copied');void this.offsetWidth;this.classList.add('copied')})";
+
 export function renderSolves(code, renderPage) {
   const n = fumenPageCount(code);
   const pics = Array.from({ length: n }, (_, i) => renderPage(i + 1)).join("");
-  return `<details class="solves"><summary>${ICON} (${n})</summary>${pics}</details>`;
+  return `<details class="solves"><summary>${ICON} (${n})<button type="button" class="copy-solves" data-fumen="${esc(code)}" onclick="${COPY_ONCLICK}" title="Copy solves">${COPY_ICON}</button></summary>${pics}</details>`;
 }

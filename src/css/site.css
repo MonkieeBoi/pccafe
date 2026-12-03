@@ -379,6 +379,24 @@ details[open]::details-content {
     opacity: 1;
 }
 
+.solves .copy-solves {
+    all: unset;
+    display: inline-flex;
+    vertical-align: middle;
+    margin-left: 0.5em;
+    padding: 2px;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.solves summary:hover .copy-solves { opacity: 0.35; }
+.solves .copy-solves.copied { animation: flash 0.6s ease-out; }
+
+@keyframes flash {
+    from { opacity: 1; }
+}
+
 #mirror-toggle svg {
     transition: transform 0.3s cubic-bezier(.4, 0, .2, 0.5);
 }

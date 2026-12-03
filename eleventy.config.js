@@ -4,10 +4,11 @@ import { fumenPageCount, fumenSvg, renderSolves } from "./fumen-svg.js";
 import { renderTree } from "./tree.js";
 
 const esc = (s) =>
-    String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(
-        />/g,
-        "&gt;",
-    );
+    String(s)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
 
 const flip = { L: "J", J: "L", S: "Z", Z: "S" };
 const ORDER = "TIJLOSZ";
