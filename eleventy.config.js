@@ -13,8 +13,14 @@ const esc = (s) =>
 const flip = { L: "J", J: "L", S: "Z", Z: "S" };
 const ORDER = "TIJLOSZ";
 
-const sortBlock = (s) =>
-    [...s].sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b)).join("");
+const sortBlock = (s) => {
+    const counts = {};
+    for (const c of s) counts[c] = (counts[c] || 0) + 1;
+
+    return [...s]
+        .sort((a, b) => counts[b] - counts[a] || ORDER.indexOf(a) - ORDER.indexOf(b))
+        .join("");
+};
 
 function normalizeText(text) {
     return String(text).replace(/\b[IJLOSTZ]+\b/g, sortBlock);

@@ -1,0 +1,27 @@
+{
+    "S": {
+        "title": "S",
+        "tags": [ "normal" ],
+        "comment": "Fails on [TO]!S",
+        "setup": "v115@Mhg0Deg0BeRpi0Bei0RpzhKeAgl",
+        "solves": "v115@9gRpi0BthlwhRpR4g0A8BtglwhA8R4E8glwhI8whJe?Agl"
+    },
+    "Z": {
+        "title": "Z",
+        "tags": [ "normal" ],
+        "setup": "v115@Rhg0GeRpi0zhAeRpJeAgl",
+        "solves": "v115@9gk0R4whRpBth0R4glwhRpA8Btg0ilwhI8whB8JeAg?lAhBPQLQaFeAPBeAtFewhwwBtWeAgl9gCPxwglDegWglwhw?wxSEehlQawSYeAgl"
+    },
+    "O/JL": {
+        "title": "O/L",
+        "tags": [ "normal" ],
+        "setup": "v115@ShRpg0GeRpi0zhJeAgl",
+        "solves": "v115@9gwhRpilR4Atg0whRpglg0R4Btg0whC8i0Ath0whI8?JeAglAhwwhlRaglDewwwhxSgWglEewhBPgWVeAglAhQahlC?PDexSglgWwwwhEewSglxwVeAglDhBtwwwhFeAtBeAPFeQaQ?LBPTeAgl9gwwRpwhhWRLhHwwTphWQLAPwhwwCeQpgWAPAex?hwwSeAgl"
+    },
+    "TIJ": {
+        "title": "TIJ",
+        "tags": [ "normal" ],
+        "setup": "v115@Ghg0Ieg0Gei0Cezhi0JeAgl",
+        "solves": "v115@9gwhilRpi0A8whglBtRpR4g0A8whRpBtR4C8whRpG8?JeAgl+gxhAtQpyhAPBewhQaglxhRLAPDeglZeAgl+gQpwhg?WwhgWQLAPwhBeRpAeRpAexhDegWBeQLWeAgl9gwhAPgWQpA?exhCeQpgWxhQaAPwhDehWwSglQaAtCeyhQeAgl"
+    }
+}
