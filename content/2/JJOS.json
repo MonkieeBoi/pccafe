@@ -1,0 +1,52 @@
+{
+    "Z/IO": {
+        "title": "Z/IO",
+        "tags": [ "normal" ],
+        "setup": "v115@Khg0GeR4g0RpDeR4h0RpNeAgl",
+        "solves": "v115@9gh0R4Rpwhh0Atg0R4A8Rpwhg0Btg0E8whg0AtglF8?whilJeAglDhQpgWAPgWFewwgWAegWFewwAeglHeSaJeAglD?hwSgWHeQLgWAeAtFeQLhWAtGeQpxwJeAgl"
+    },
+    "S": {
+        "title": "S",
+        "tags": [ "normal" ],
+        "setup": "v115@Khg0GeR4g0RpDeR4h0RpNeAgl",
+        "solves": "v115@9gh0R4Rpzhg0R4A8RpBthlg0E8g0BtglF8i0glJeAg?lEhyhFewSgWglAtFeQLBeAtFeQLgWAeAtJeAglBhRayhQaD?eQawhQpwhQaQLFewwhlQLFeQpBeQLJeAglBhxhQaSpDewhQ?awSQpwhQpFeQLAegWwhFewSgWAPwhJeAgl"
+    },
+    "JO": {
+        "title": "JO",
+        "tags": [ "normal" ],
+        "setup": "v115@Qhg0Rpg0Feg0Rpi0Ceh0JeAgl",
+        "solves": "v115@9gRpBtglwhh0R4Rpilwhg0R4D8Btwhg0R4F8whR4B8?JeAgl9gQpgWxSQawhBPBeRpAtyhgWFeRaQpgWHeQpNeAgl9?gwSglCeQaBtBexSgWwhQaAeglFexhgWglHegWNeAgl"
+    },
+    "IL/JL/LO": {
+        "title": "IL/JL/LO",
+        "tags": [ "normal" ],
+        "setup": "v115@9gQ4IeR4Heg0Q4FeRpi0EeRpJeAgl",
+        "solves": "v115@9gA8hlzhi0B8glh0Deg0B8glg0RpBeE8g0RpBeB8Je?Agl+ghWRaxwAexSBegWgHAPhlg0QpwSBegWgHQaQph0EeQL?hWwhg0LeAgl+gzhxSAeRpBeQ4AtglxhAeRpBeR4glgWAPFe?g0yhMeAgl+gRphlBtBeAPBewSAeQpAtQpCPBehHxSAtFeAP?whBtMeAgl+ghlQpAtAewSQLwSwhBeglQpAewSgWQaxhBeyw?QpAPQLEeQpQaBPQLLeAgl+ghWwhAeAPQawwRpBegWwSQaxS?AegWQpBexhAeQaxhFeAtBewhLeAglChhWRLAPEexwxhAPEe?QpAewhGeAtxhLeAglDhxwglwhBeRpAeQLAPAexhBexSAeQL?QpQaGeQLQpQaLeAgl"
+    },
+    "TIJ": {
+        "title": "TIJ OQB",
+        "tags": [ "oqb" ],
+        "trees": [
+            {
+                "p": "Js7",
+                "c": [
+                    {
+                        "label": "L",
+                        "p": "O0Js4S2",
+                        "solves": "v115@9gilzhi0glBtB8R4Rpg0L8BtR4A8RpA8JeAgl"
+                    },
+                    {
+                        "label": "O",
+                        "p": "Sv0O2Js4",
+                        "solves": "v115@9gilBtRpg0R4A8zhRpi0J8glC8BtA8R4A8JeAgl"
+                    },
+                    {
+                        "label": "S/Z",
+                        "p": "Jw3S1",
+                        "solves": "v115@9gwhh0R4ilRpwhg0R4A8glBtRpwhg0C8RpC8whD8Rp?BtA8JeAgl9gwhBPBeQaxhBewhgWCeSaBeQpgWCegWQpCeQp?DegWQphlKeAgl"
+                    }
+                ]
+            }
+        ]
+    }
+}
