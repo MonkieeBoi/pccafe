@@ -1,0 +1,208 @@
+{
+    "SZ": {
+        "title": "SZ",
+        "tags": [ "normal" ],
+        "setup": "v115@LhRpDeg0Beg0RpBtBel0AeBtKeAgl",
+        "solves": "v115@9gRpzhh0hlRpR4B8g0BtglA8R4E8BtF8g0B8glJeAg?l"
+    },
+    "S": {
+        "title": "S",
+        "tags": [ "normal" ],
+        "setup": "v115@Qhg0Rpg0AeBtCeg0Rpi0BtAeh0JeAgl",
+        "solves": "v115@9gRpQ4Bthlwhh0RpR4Btglwhg0D8Q4B8glwhg0H8wh?B8JeAgl"
+    },
+    "OZ": {
+        "title": "OZ",
+        "tags": [ "normal" ],
+        "setup": "v115@Rhi0RpBti0Beg0RpAeBtAeg0JeAgl",
+        "solves": "v115@9gzhglh0R4AtRpilg0R4BtJ8RpC8g0B8AtA8JeAgl"
+    },
+    "LZ": {
+        "title": "LZ",
+        "tags": [ "normal" ],
+        "setup": "v115@9gzhglh0R4AtRpilg0R4BtJ8RpC8g0B8AtA8JeAgl",
+        "solves": "v115@9gh0R4zhRpg0R4ilBtRpJ8g0B8glC8BtA8JeAgl"
+    },
+    "JL": {
+        "title": "JL",
+        "tags": [ "normal" ],
+        "setup": "v115@Rhg0Beg0AeBtCel0BtLeAgl",
+        "solves": "v115@9gRpg0Q4BtzhRpg0R4BtilA8h0A8Q4B8glRpH8RpJe?Agl/gwhJeRaFexhAeQaYeAgl"
+    },
+    "JO": {
+        "title": "JO",
+        "tags": [ "normal" ],
+        "setup": "v115@OhBtAeRpEeg0BtRpEei0JeAgl",
+        "solves": "v115@9gilzhi0glDeRpB8g0B8Beg0RpE8Bei0C8JeAgl9gx?hAexhh0CewhQpBtQ4AtQpEexhQLgWQpEeglAtgWOeAgl9gQ?pgWSaEeRpglAewSQLAPEehlRpAPEewhQaQpwhAPMeAgl9gw?Sglg0BehHCexSwhQpAeglFeQpAthWFeRpQawSglMeAgl9gQ?pgWgHBeg0whCeRpQawSAeQpwwEewSAPhlwwEexSAPhWMeAg?l"
+    },
+    "LO": {
+        "title": "LO",
+        "tags": [ "normal" ],
+        "setup": "v115@Hhh0AtGeg0BtEeRpg0AtFeRpJeAgl",
+        "solves": "v115@9gzhg0DeglC8j0ilC8g0RpBeD8h0RpBeB8JeAgl9gy?wAegHCeQpwhCeQLBeAPAexhCeQLQpwSAeglEeQLQpwSAegl?LeAglBhyhQ4AtQaCewwAegWglAeRaCewwwSQpAtglEewwwS?QpQ4wwLeAglAhRpBehHFeRpGeBtRaFexhBPLeAgl"
+    },
+    "IZ": {
+        "title": "IZ OQB",
+        "tags": [ "oqb" ],
+        "trees": [
+            {
+                "p": "Jw8",
+                "c": [
+                    {
+                        "label": "J/L",
+                        "p": "Zv7Js4",
+                        "solves": "v115@9gRph0R4zhRpg0R4ilB8RpBtF8Rpg0BtglD8JeAgl/?gxhwSAPglyhQpAtwhxSxhCeRpglIeQLxSQaNeAgl"
+                    },
+                    {
+                        "label": "O/S",
+                        "p": "Zv7O0",
+                        "solves": "v115@9gRph0R4zhRpg0R4ilD8Bti0E8g0Btglg0C8JeAgl9?gRaAPAeBPDeQawhgWQaAPwhxwGexhFehlAtNeAgl9gxhAtA?eQpQaDewhQaAegWQpQaFeglAegWJeBPMeAgl"
+                    }
+                ]
+            }
+        ]
+    },
+    "IL": {
+        "title": "IL OQB",
+        "tags": [ "oqb" ],
+        "trees": [
+            {
+                "p": "Js7",
+                "c": [
+                    {
+                        "label": "J/O",
+                        "p": "Zv6Je0",
+                        "solves": "v115@Bhglwhg0A8RpB8ilwhB8RpA8BeRpwhE8BeRpwhi0A8?JeAgl9gi0AegWQagHEeAtAegWQaEeRpQawSQaEeRpRaAeSL?KeAgl"
+                    },
+                    {
+                        "label": "S/Z",
+                        "p": "Zv6O8Js0",
+                        "solves": "v115@9gRpDeg0C8zhhlG8BeglD8RpA8Begli0A8JeAgl"
+                    }
+                ]
+            }
+        ]
+    },
+    "IO": {
+        "title": "IO OQB",
+        "tags": [ "oqb" ],
+        "trees": [
+            {
+                "p": "Jw8",
+                "c": [
+                    {
+                        "label": "J/L",
+                        "p": "J0O3",
+                        "solves": "v115@9gi0RpilR4Btg0RpBtR4B8BtB8zhF8glBtB8JeAgl9?gCPRpAthWxDgWQawShWxSxDBeRaBeRpRaFeAtNeAgl9gCtx?SQLDeglwhQphlAewhDexhBewSgWHeQLhWLeAgl9gxSAeRa0?hRaAeQawSQagWAeAtBehlBeQagWBtFeQagWglLeAgl"
+                    },
+                    {
+                        "label": "S/Z",
+                        "p": "Je0Zv5O7",
+                        "solves": "v115@Bhi0ilB8zhE8BeRpF8BeRpA8g0glB8JeAgl"
+                    }
+                ]
+            }
+        ]
+    },
+    "JZ": {
+        "title": "JZ OQB",
+        "tags": [ "oqb" ],
+        "trees": [
+            {
+                "p": "J0",
+                "c": [
+                    {
+                        "label": "I",
+                        "p": "O3",
+                        "c": [
+                            {
+                                "label": "L/S",
+                                "p": "J5Z7",
+                                "solves": "v115@9gRpzhBthlRpR4i0BtglA8R4C8g0B8glJ8JeAgl"
+                            },
+                            {
+                                "label": "O",
+                                "p": "Jw8",
+                                "solves": "v115@9gRpg0ilzhRpg0glBtR4AtB8h0B8DtF8R4AtB8JeAg?l9gRpAexhAexhh0xhAewhQawShHwSBehWDeRpFeQLwSMeAg?l"
+                            }
+                        ]
+                    },
+                    {
+                        "label": "I",
+                        "p": "Z5",
+                        "c": [
+                            {
+                                "label": "L",
+                                "p": "J7O0",
+                                "solves": "v115@9gB8g0ilzhB8g0glAtR4A8RpA8h0BtH8AtR4B8RpJe?Agl"
+                            },
+                            {
+                                "label": "O/S",
+                                "p": "Jw8O7",
+                                "solves": "v115@9gRpg0ilzhRpg0glAtR4D8h0BtH8AtR4D8JeAgl"
+                            }
+                        ]
+                    },
+                    {
+                        "label": "L/S",
+                        "p": "O3Z7",
+                        "solves": "v115@9gRph0zhhlRpj0AtR4glA8h0B8BtB8glE8AtR4B8Je?Agl/gRLBeRpDexhBeglxSBexhBehlHeglRaLeAgl"
+                    },
+                    {
+                        "label": "O",
+                        "p": "Z0Jw6O8",
+                        "solves": "v115@9gzhQ4glh0RpB8BtR4g0A8RpC8BtQ4g0F8ilD8JeAg?lChwwHeRLIeQLGexwOeAgl"
+                    }
+                ]
+            }
+        ]
+    },
+    "IJ": {
+        "title": "IJ OQB",
+        "tags": [ "oqb" ],
+        "trees": [
+            {
+                "p": "J0",
+                "c": [
+                    {
+                        "label": "Z",
+                        "p": "O3",
+                        "c": [
+                            {
+                                "label": "L/S",
+                                "p": "J5Z7",
+                                "solves": "v115@9gRpzhBthlRpR4i0BtglA8R4C8g0B8glJ8JeAgl"
+                            },
+                            {
+                                "label": "O",
+                                "p": "Jw8",
+                                "solves": "v115@9gRpg0ilzhRpg0glBtR4AtB8h0B8DtF8R4AtB8JeAg?l9gRpAexhAexhh0xhAewhQawShHwSBehWDeRpFeQLwSMeAg?l"
+                            }
+                        ]
+                    },
+                    {
+                        "label": "Z",
+                        "p": "Z5",
+                        "c": [
+                            {
+                                "label": "L",
+                                "p": "J7O0",
+                                "solves": "v115@9gB8g0ilzhB8g0glAtR4A8RpA8h0BtH8AtR4B8RpJe?Agl"
+                            },
+                            {
+                                "label": "O/S",
+                                "p": "Jw8O7",
+                                "solves": "v115@9gRpg0ilzhRpg0glAtR4D8h0BtH8AtR4D8JeAgl"
+                            }
+                        ]
+                    },
+                    {
+                        "label": "Otherwise",
+                        "p": "Z0O8",
+                        "solves": "v115@9gi0RpDeglB8g0zhilC8i0BeE8Rpg0BeB8JeAglAhR?aglR4QpwhCeRph0AtxhCeSLwhg0EeQawhgWh0LeAgl9gSLQ?axhQLQaRpBegWAeQaAPQLwhAtQpCeywg0whEeglAeglBPLe?Agl9gywQpwhAtAeAPxSBehlQpAtwwQLAPwSDehWAeQLEegl?wSQLRaLeAglAhwSAewSxwEeQLAPxSAtEeQLgWQpAeAtEeQL?xhxwLeAglBhhWQLQaRpGewhAtQpDewhAPwSgWFezhLeAgl"
+                    }
+                ]
+            }
+        ]
+    }
+}
