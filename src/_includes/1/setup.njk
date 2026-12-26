@@ -21,3 +21,26 @@ noSearch: true
     </li>
   {% endfor %}
 </ul>
+
+{% macro card(title, fumen, comment) %}
+  <section class="entry-card">
+    <h4>{% rawLabel title %}</h4>
+    {% if comment %}<p class="comment">{% rawLabel comment %}</p>{% endif %}
+    {% for p in fumen | fumenPages %}
+      {% rawFumen fumen, {page: p} %}
+    {% endfor %}
+  </section>
+{% endmacro %}
+
+{% set s = d.setup %}
+  <h2>3p Solves</h2>
+
+  {% for category in s.3psolves %}
+    <h3>{% rawLabel category.title %}</h3>
+
+    <div class="entry-grid">
+      {% for b in category.bags %}
+        {{ card(b.bag, b.solves, b.comment) }}
+      {% endfor %}
+    </div>
+  {% endfor %}

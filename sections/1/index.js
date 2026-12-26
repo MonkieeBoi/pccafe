@@ -1,8 +1,14 @@
 import { readJson } from "../../lib.js";
+import fs from "node:fs";
 
 export const meta = { title: "1st" };
 const dir = "content/1";
 const clean = (f) => f.replace(/[?\s]/g, "");
+
+function details(id) {
+    const p = `${dir}/setups/${id}.json`;
+    return fs.existsSync(p) ? readJson(p) : {};
+}
 
 function load() {
     const notation = readJson(`${dir}/notation.json`);
@@ -16,8 +22,7 @@ function load() {
                     `No notation for ${item.slug}.json "${key}".`,
                 );
             }
-            const setup =
-                (setups[id] ??= { id, title: id, fumens: [], uses: [] });
+            const setup = (setups[id] ??= { id, title: id, fumens: [], uses: [], ...details(id) });
             if (!setup.fumens.some((f) => clean(f) === clean(data.fumen))) {
                 setup.fumens.push(data.fumen);
             }
@@ -26,6 +31,14 @@ function load() {
         });
         return { ...item, entries };
     });
+    if (fs.existsSync(`${dir}/setups`)) {
+        for (const f of fs.readdirSync(`${dir}/setups`)) {
+            if (!setups[f.replace(".json", "")]) console.warn(`setups/${f}: no setup with that id`);
+        }
+    }
+    for (const s of Object.values(setups)) {
+      s.uses.sort((a, b) => b.per - a.per);
+    }
     return { setups, metadata };
 }
 
