@@ -1,7 +1,8 @@
-import { EleventyHtmlBasePlugin } from "@11ty/eleventy";
+import { EleventyHtmlBasePlugin, IdAttributePlugin } from "@11ty/eleventy";
 import rangefindPlugin from "eleventy-plugin-rangefind";
 import { fumenPageCount, fumenSvg, renderSolves } from "./fumen-svg.js";
 import { renderTree } from "./tree.js";
+import { Board } from "./board.js";
 
 const esc = (s) =>
     String(s)
@@ -50,6 +51,7 @@ const colorize = (html) =>
             ).join(""))
         .replaceAll("\n", "<br>");
 
+
 export default function(eleventyConfig) {
     eleventyConfig.addPlugin(EleventyHtmlBasePlugin);
     const PATH_PREFIX = process.env.PATH_PREFIX || "/";
@@ -57,10 +59,16 @@ export default function(eleventyConfig) {
         baseUrl: PATH_PREFIX,
         src: `${PATH_PREFIX}rangefind/`
     });
+    eleventyConfig.addPlugin(IdAttributePlugin);
     eleventyConfig.addWatchTarget("content/");
     eleventyConfig.addPassthroughCopy("src/js");
     eleventyConfig.addPassthroughCopy("src/css");
     eleventyConfig.addPassthroughCopy("src/assets");
+
+    eleventyConfig.addPassthroughCopy({
+      "node_modules/tocbot/dist/tocbot.min.js": "js/tocbot.js",
+      "node_modules/tocbot/dist/tocbot.css": "css/tocbot.css",
+    });
 
     eleventyConfig.addShortcode("fumen", (code, { rows = 4, lock = true, page = null } = {}) =>
         both((mirror) => img(fumenSvg(code, { rows, lock, page, mirror })))
@@ -114,6 +122,14 @@ export default function(eleventyConfig) {
                 colorize(esc(mirror ? mirrorText(text) : normalizeText(text))),
         })
     );
+
+
+    eleventyConfig.addShortcode("continuation", (base, p, opts = {}) => {
+        const start = new Board().applyNotation(base);
+        const board = p ? start.greyed().applyNotation(p) : start;
+        return img(fumenSvg(board, { rows: opts.rows ?? 4, mirror: false }));
+    });
+
 
     eleventyConfig.addFilter("withTag", (entries, tags) => {
         const wanted = Array.isArray(tags) ? tags : [tags];

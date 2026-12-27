@@ -1,8 +1,10 @@
 ---
 layout: base.njk
 noSearch: true
+toc: true
 ---
 {% set d = view.data %}
+{% set s = d.setup %}
 
 <h1>1st</h1>
 
@@ -11,6 +13,8 @@ noSearch: true
     {% rawFumen f, {page: p} %}
   {% endfor %}
 {% endfor %}
+
+<div class="js-toc"></div>
 
 <h2>Used by</h2>
 <ul>
@@ -22,6 +26,28 @@ noSearch: true
   {% endfor %}
 </ul>
 
+{% if s.fqoqb %}
+<h2>Fail Queue OQB</h2>
+{% endif %}
+
+{% for group in s.fqoqb %}
+  <h3>{% rawLabel group.title %}</h3>
+
+  <div class="entry-grid">
+    {% for item in group["4ps"] %}
+      <section class="entry-card">
+        <br>
+        {% continuation s.id, item.setup %}
+        <ul class="queues">
+          {% for q in item.queues %}
+            <li>{% rawLabel q %}</li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endfor %}
+  </div>
+{% endfor %}
+
 {% macro card(title, fumen, comment) %}
   <section class="entry-card">
     <h4>{% rawLabel title %}</h4>
@@ -32,15 +58,39 @@ noSearch: true
   </section>
 {% endmacro %}
 
-{% set s = d.setup %}
-  <h2>3p Solves</h2>
+{% if s.3psolves %}
+<h2>3p Solves</h2>
+{% endif %}
 
-  {% for category in s.3psolves %}
-    <h3>{% rawLabel category.title %}</h3>
+{% for category in s.3psolves %}
+<h3>{% rawLabel category.title %}</h3>
 
-    <div class="entry-grid">
-      {% for b in category.bags %}
-        {{ card(b.bag, b.solves, b.comment) }}
-      {% endfor %}
-    </div>
+<div class="entry-grid">
+  {% for b in category.bags %}
+    {{ card(b.bag, b.solves, b.comment) }}
   {% endfor %}
+</div>
+{% endfor %}
+
+{% if s.badoqb %}
+<h2>{% rawLabel "Non-Failing T + Odd L/J OQB" %}</h2>
+{% endif %}
+
+{% for group in s.badoqb %}
+  <h3>{% rawLabel group.title %}</h3>
+
+  <div class="entry-grid">
+    {% for item in group["4ps"] %}
+      <section class="entry-card">
+        <br>
+        {% continuation s.id, item.setup %}
+        <ul class="queues">
+          {% for q in item.queues %}
+            <li>{% rawLabel q %}</li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endfor %}
+  </div>
+{% endfor %}
+

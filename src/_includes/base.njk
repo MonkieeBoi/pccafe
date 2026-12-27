@@ -13,6 +13,7 @@
         } catch (e) { }
     </script>
     <link rel="stylesheet" href="/css/site.css">
+    {% if toc %}<link rel="stylesheet" href="/css/tocbot.css">{% endif %}
 </head>
 
 <body {% if noSearch %}data-rangefind-ignore{% endif %}>
@@ -57,6 +58,22 @@
     <script src="/js/tree.js"></script>
     <script src="/js/mirror.js"></script>
     <script src="/js/search.js"></script>
+
+    {% if toc %}
+      <script src="/js/tocbot.js"></script>
+      <script>
+        tocbot.init({
+          tocSelector: ".js-toc",
+          contentSelector: "body",
+          headingSelector: "h2, h3",
+          collapseDepth: 3,
+          scrollSmooth: true,
+          headingsOffset: 64,
+          scrollSmoothOffset: -64,
+        });
+      </script>
+    {% endif %}
+
 </body>
 
 </html>
