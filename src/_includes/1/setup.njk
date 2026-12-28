@@ -3,22 +3,64 @@ layout: base.njk
 noSearch: true
 toc: true
 ---
-{% set d = view.data %}
-{% set s = d.setup %}
+{% set s = view.data.setup %}
+
+{% macro pages(fumen) %}
+  {% for p in fumen | fumenPages %}
+    {% rawFumen fumen, {page: p} %}
+  {% endfor %}
+{% endmacro %}
+
+{% macro card(title, fumen, comment) %}
+  <section class="entry-card">
+    <h4>{% rawLabel title %}</h4>
+    {% if comment %}<p class="comment">{% rawLabel comment %}</p>{% endif %}
+    {{ pages(fumen) }}
+  </section>
+{% endmacro %}
+
+{% macro queueList(queues) %}
+  <ul class="queues">
+    {% for q in queues %}
+      <li>{% rawLabel q %}</li>
+    {% endfor %}
+  </ul>
+{% endmacro %}
+
+{% macro oqbGroups(groups, setupId) %}
+  {% for group in groups %}
+    <h3>{% rawLabel group.title %}</h3>
+
+    <div class="entry-grid">
+      {% for item in group["4ps"] %}
+        <section class="entry-card">
+          <br>
+          {% continuation setupId, item.setup %}
+          {% if item.summary %}
+            <details>
+              <summary>{% rawLabel item.summary %}</summary>
+              {{ queueList(item.queues) }}
+            </details>
+          {% else %}
+            {{ queueList(item.queues) }}
+          {% endif %}
+        </section>
+      {% endfor %}
+    </div>
+  {% endfor %}
+{% endmacro %}
 
 <h1>1st</h1>
 
-{% for f in d.setup.fumens %}
-  {% for p in f | fumenPages %}
-    {% rawFumen f, {page: p} %}
-  {% endfor %}
+{% for f in s.fumens %}
+  {{ pages(f) }}
 {% endfor %}
 
 <div class="js-toc"></div>
 
 <h2>Used by {% if s.used %} ({% rawLabel s.used %}) {% endif %}</h2>
 <ul>
-  {% for u in d.setup.uses %}
+  {% for u in s.uses %}
     <li>
       <a href="/1/#{{ u.subsection }}">{% rawLabel u.subsection %}</a>
       {{ u.per | round(2) }}%
@@ -27,70 +69,23 @@ toc: true
 </ul>
 
 {% if s.fqoqb %}
-<h2>Fail Queue OQB</h2>
+  <h2>Fail Queue OQB</h2>
+  {{ oqbGroups(s.fqoqb, s.id) }}
 {% endif %}
-
-{% for group in s.fqoqb %}
-  <h3>{% rawLabel group.title %}</h3>
-
-  <div class="entry-grid">
-    {% for item in group["4ps"] %}
-      <section class="entry-card">
-        <br>
-        {% continuation s.id, item.setup %}
-        <ul class="queues">
-          {% for q in item.queues %}
-            <li>{% rawLabel q %}</li>
-          {% endfor %}
-        </ul>
-      </section>
-    {% endfor %}
-  </div>
-{% endfor %}
-
-{% macro card(title, fumen, comment) %}
-  <section class="entry-card">
-    <h4>{% rawLabel title %}</h4>
-    {% if comment %}<p class="comment">{% rawLabel comment %}</p>{% endif %}
-    {% for p in fumen | fumenPages %}
-      {% rawFumen fumen, {page: p} %}
-    {% endfor %}
-  </section>
-{% endmacro %}
 
 {% if s.3psolves %}
-<h2>3p Solves</h2>
-{% endif %}
-
-{% for category in s.3psolves %}
-<h3>{% rawLabel category.title %}</h3>
-
-<div class="entry-grid">
-  {% for b in category.bags %}
-    {{ card(b.bag, b.solves, b.comment) }}
+  <h2>3p Solves</h2>
+  {% for category in s.3psolves %}
+    <h3>{% rawLabel category.title %}</h3>
+    <div class="entry-grid">
+      {% for b in category.bags %}
+        {{ card(b.bag, b.solves, b.comment) }}
+      {% endfor %}
+    </div>
   {% endfor %}
-</div>
-{% endfor %}
+{% endif %}
 
 {% if s.badoqb %}
-<h2>{% rawLabel "Non-Failing T + Odd L/J OQB" %}</h2>
+  <h2>{% rawLabel "Non-Failing T + Odd L/J OQB" %}</h2>
+  {{ oqbGroups(s.badoqb, s.id) }}
 {% endif %}
-
-{% for group in s.badoqb %}
-  <h3>{% rawLabel group.title %}</h3>
-
-  <div class="entry-grid">
-    {% for item in group["4ps"] %}
-      <section class="entry-card">
-        <br>
-        {% continuation s.id, item.setup %}
-        <ul class="queues">
-          {% for q in item.queues %}
-            <li>{% rawLabel q %}</li>
-          {% endfor %}
-        </ul>
-      </section>
-    {% endfor %}
-  </div>
-{% endfor %}
-
