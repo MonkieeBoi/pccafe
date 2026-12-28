@@ -16,7 +16,7 @@ toc: true
 
 <div class="js-toc"></div>
 
-<h2>Used by</h2>
+<h2>Used by {% if s.used %} ({% rawLabel s.used %}) {% endif %}</h2>
 <ul>
   {% for u in d.setup.uses %}
     <li>

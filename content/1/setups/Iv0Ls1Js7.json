@@ -1,5 +1,32 @@
 {
+    "used": "+T+O",
     "fqoqb": [
+        {
+            "title": "SZ",
+            "4ps": [
+                {
+                    "setup": "O8",
+                    "queues": ["[IJ]!O", "[TL]!O", "[TS]!O", "[SZ]!T", "TOZ", "ZOT"]
+                },
+                {
+                    "setup": "O1",
+                    "queues": ["[OSZ]!", "[TZ]!O"]
+                }
+            ]
+        },
+        {
+            "title": "ZS",
+            "4ps": [
+                {
+                    "setup": "O1",
+                    "queues": ["[IL]!O", "[TJ]!O", "[TZ]!O", "[SZ]!T", "SOT", "TOS"]
+                },
+                {
+                    "setup": "O8",
+                    "queues": ["[OSZ]!", "[TS]!O"]
+                }
+            ]
+        },
         {
             "title": "OS",
             "4ps": [
@@ -33,17 +60,35 @@
                     "queues": ["[SZ]!O", "[SZ]!T"]
                 }
             ]
-        },
+        }
+    ],
+    "badoqb": [
         {
             "title": "SZ",
             "4ps": [
                 {
+                    "setup": "Ts4",
+                    "queues": [
+                        "[TLZ]!",
+                        "[TIJ]!",
+                        "[TIL]!",
+                        "[TJS]!"
+                    ]
+                },
+                {
                     "setup": "O8",
-                    "queues": ["[IJ]!O", "[OS]!Z", "[SZ]!O", "[SZ]!T", "[TL]!O", "[TS]!O", "TOZ", "ZOT"]
+                    "queues": [
+                        "[TJO]!",
+                        "[TJZ]!",
+                        "[TLS]!",
+                        "[TO]!L"
+                    ]
                 },
                 {
                     "setup": "O1",
-                    "queues": ["[OSZ]!", "[TZ]!O", "[SZ]!T", "TOZ"]
+                    "queues": [
+                        "[LO]!T"
+                    ]
                 }
             ]
         },
@@ -51,17 +96,31 @@
             "title": "ZS",
             "4ps": [
                 {
+                    "setup": "Ts4",
+                    "queues": [
+                        "[TIJ]!",
+                        "[TIL]!",
+                        "[TJS]!",
+                        "[TLZ]!"
+                    ]
+                },
+                {
                     "setup": "O1",
-                    "queues": ["[IL]!O", "[OZ]!S", "[SZ]!O", "[SZ]!T", "[TJ]!O", "[TZ]!O", "SOT", "TOS"]
+                    "queues": [
+                        "[TLO]!",
+                        "[TJZ]!",
+                        "[TLS]!",
+                        "[TO]!J"
+                    ]
                 },
                 {
                     "setup": "O8",
-                    "queues": ["[OSZ]!", "[TS]!O", "[SZ]!T", "TOS"]
+                    "queues": [
+                        "[JO]!T"
+                    ]
                 }
             ]
-        }
-    ],
-    "badoqb": [
+        },
         {
             "title": "OS",
             "4ps": [
@@ -83,9 +142,7 @@
                     "setup": "Z4",
                     "queues": [
                         "[TJO]!",
-                        "[JZ]!T",
                         "[TZ]!J",
-                        "[LS]!T",
                         "[TS]!L",
                         "[LO]!T",
                         "[TL]!O",
@@ -120,8 +177,6 @@
                     "queues": [
                         "[TLO]!",
                         "[TZ]!J",
-                        "[JZ]!T",
-                        "[LS]!T",
                         "[TS]!L",
                         "[JO]!T",
                         "[TJ]!O",
@@ -131,66 +186,6 @@
                 {
                     "setup": "Te6",
                     "queues": ["[TO]!J"]
-                }
-            ]
-        },
-        {
-            "title": "SZ",
-            "4ps": [
-                {
-                    "setup": "Ts4",
-                    "queues": [
-                        "[TLZ]!",
-                        "[TIJ]!",
-                        "[TIL]!",
-                        "[TJS]!"
-                    ]
-                },
-                {
-                    "setup": "O8",
-                    "queues": [
-                        "[TJO]!",
-                        "[TJZ]!",
-                        "[TLS]!",
-                        "[TO]!L"
-                    ]
-                },
-                {
-                    "setup": "O1",
-                    "queues": [
-                        "[LO]!T",
-                        "[TO]!L"
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "ZS",
-            "4ps": [
-                {
-                    "setup": "Ts4",
-                    "queues": [
-                        "[TIJ]!",
-                        "[TIL]!",
-                        "[TJS]!",
-                        "[TLZ]!"
-                    ]
-                },
-                {
-                    "setup": "O1",
-                    "queues": [
-                        "[TLO]!",
-                        "[TJZ]!",
-                        "[TLS]!",
-                        "[TO]!J"
-                    ]
-                },
-                {
-                    "setup": "O8",
-                    "queues": [
-                        "[JO]!T",
-                        "[TO]!J"
-                    ]
                 }
             ]
         }
