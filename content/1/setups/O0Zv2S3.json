@@ -4,7 +4,15 @@
             "title": "IL",
             "4ps": [
                 {
+                    "setup": "Js6",
+                    "summary": "OLZ",
+                    "queues": [
+                        "OLZ"
+                    ]
+                },
+                {
                     "setup": "J0",
+                    "summary": "Otherwise",
                     "queues": [
                         "L[OZ]!",
                         "J[TZ]!",
@@ -13,12 +21,6 @@
                         "[LS]!Z",
                         "JSZ"
                     ]
-                },
-                {
-                    "setup": "Js6",
-                    "queues": [
-                        "OLZ"
-                    ]
                 }
             ]
         },
@@ -26,23 +28,26 @@
             "title": "LI",
             "4ps": [
                 {
-                    "setup": "J0",
-                    "queues": [
-                        "L[OZ]!",
-                        "[IZ]!T",
-                        "[LS]!Z"
-                    ]
-                },
-                {
                     "setup": "Js6",
+                    "summary": "OLZ",
                     "queues": [
                         "OLZ"
                     ]
                 },
                 {
                     "setup": "Jw5",
+                    "summary": "JSZ",
                     "queues": [
                         "JSZ"
+                    ]
+                },
+                {
+                    "setup": "J0",
+                    "summary": "Otherwise",
+                    "queues": [
+                        "L[OZ]!",
+                        "[IZ]!T",
+                        "[LS]!Z"
                     ]
                 }
             ]

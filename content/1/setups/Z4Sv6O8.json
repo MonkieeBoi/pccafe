@@ -4,7 +4,15 @@
             "title": "IJ",
             "4ps": [
                 {
+                    "setup": "Ls1",
+                    "summary": "OJS",
+                    "queues": [
+                        "OJS"
+                    ]
+                },
+                {
                     "setup": "L7",
+                    "summary": "Otherwise",
                     "queues": [
                         "J[OS]!",
                         "L[TS]!",
@@ -13,12 +21,6 @@
                         "[JZ]!S",
                         "LZS"
                     ]
-                },
-                {
-                    "setup": "Ls1",
-                    "queues": [
-                        "OJS"
-                    ]
                 }
             ]
         },
@@ -26,23 +28,26 @@
             "title": "JI",
             "4ps": [
                 {
-                    "setup": "L7",
-                    "queues": [
-                        "J[OS]!",
-                        "[IS]!T",
-                        "[JZ]!S"
-                    ]
-                },
-                {
                     "setup": "Ls1",
+                    "summary": "OJS",
                     "queues": [
                         "OJS"
                     ]
                 },
                 {
                     "setup": "Le3",
+                    "summary": "LZS",
                     "queues": [
                         "LZS"
+                    ]
+                },
+                {
+                    "setup": "L7",
+                    "summary": "Otherwise",
+                    "queues": [
+                        "J[OS]!",
+                        "[IS]!T",
+                        "[JZ]!S"
                     ]
                 }
             ]
@@ -110,8 +115,21 @@
             "title": "[JL]!",
             "4ps": [
                 {
+                    "setup": "Iv0",
+                    "queues": [
+                        "J[TO]!",
+                        "OJT"
+                    ]
+                },
+                {
+                    "setup": "T3",
+                    "queues": [
+                        "JTI"
+                    ]
+                },
+                {
                     "setup": "I5",
-                    "summary": "Remaining",
+                    "summary": "Otherwise",
                     "queues": [
                         "[TIL]!",
                         "[TJS]!",
@@ -124,19 +142,6 @@
                         "TJI",
                         "[TO]!J",
                         "TJO"
-                    ]
-                },
-                {
-                    "setup": "Iv0",
-                    "queues": [
-                        "J[TO]!",
-                        "OJT"
-                    ]
-                },
-                {
-                    "setup": "T3",
-                    "queues": [
-                        "JTI"
                     ]
                 }
             ]
