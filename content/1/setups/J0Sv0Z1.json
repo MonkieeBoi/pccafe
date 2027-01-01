@@ -1,0 +1,227 @@
+{
+    "fqoqb": [
+        {
+            "title": "TO/[LO]!",
+            "4ps": [
+                {
+                    "setup": "I6",
+                    "queues": [
+                        "[IL]!S"
+                    ]
+                },
+                {
+                    "setup": "Iv9",
+                    "queues": [
+                        "ZSO"
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "OT",
+            "4ps": [
+                {
+                    "setup": "Iv9",
+                    "queues": [
+                        "ZSO"
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "TI/[IL]!",
+            "4ps": [
+                {
+                    "setup": "O8",
+                    "queues": [
+                        "LZS",
+                        "ZSO"
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "IT",
+            "4ps": [
+                {
+                    "setup": "O8",
+                    "queues": [
+                        "ZSO"
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "IO",
+            "4ps": [
+                {
+                    "setup": "Lw8",
+                    "queues": [
+                        "[IL]!S",
+                        "ZSO"
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "OI",
+            "4ps": [
+                {
+                    "setup": "L2",
+                    "queues": [
+                        "LZS"
+                    ]
+                },
+                {
+                    "setup": "Ts2",
+                    "queues": [
+                        "ZSO"
+                    ]
+                }
+            ]
+        }
+    ],
+    "badoqb": [
+        {
+            "title": "[TO]!",
+            "4ps": [
+                {
+                    "setup": "L2",
+                    "queues": [
+                        "[TIJ]!",
+                        "[TIL]!",
+                        "[JO]!T",
+                        "[LO]!T",
+                        "[TJ]!O",
+                        "[TL]!O"
+                    ]
+                },
+                {
+                    "setup": "Iv9",
+                    "queues": [
+                        "[TJZ]!",
+                        "[TLZ]!",
+                        "[TO]!J",
+                        "[TO]!L"
+                    ]
+                },
+                {
+                    "setup": "I30",
+                    "queues": [
+                        "[TJ]!S",
+                        "[TL]!S"
+                    ]
+                },
+                {
+                    "setup": "I5",
+                    "queues": [
+                        "[TS]!L"
+                    ]
+                },
+                {
+                    "setup": "I2",
+                    "queues": [
+                        "[LS]!T",
+                        "[JS]!T",
+                        "[TS]!J"
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "[TI]!",
+            "4ps": [
+                {
+                    "setup": "L2",
+                    "summary": "See I",
+                    "queues": [
+                        "[TIJ]!",
+                        "[TIL]!"
+                    ]
+                },
+                {
+                    "setup": "O8",
+                    "summary": "Otherwise",
+                    "queues": [
+                        "[TJO]!",
+                        "[TLO]!",
+                        "[TJS]!",
+                        "[TLS]!",
+                        "[TJZ]!",
+                        "[TLZ]!"
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "+T",
+            "4ps": [
+                {
+                    "setup": "Ts2",
+                    "summary": "All",
+                    "queues": [
+                        "[TIJ]!",
+                        "[TIL]!",
+                        "[TJO]!",
+                        "[TJS]!",
+                        "[TJZ]!",
+                        "[TLO]!",
+                        "[TLS]!",
+                        "[TLZ]!"
+                    ]
+                }
+            ]
+        }
+    ],
+    "3psolves": [
+        {
+            "title": "Even L/J",
+            "bags": [
+                { "bag": "TIO", "solves": "v115@9gC8zhRpwhD8ywRpwhB8zwglRpwhC8wwilRpwhJeAg?l" },
+                { "bag": "TIS", "solves": "v115@9gC8zhwwR4D8glRpywB8ilRpywC8zhR4wwJeAgl" },
+                { "bag": "TIZ", "solves": "v115@9gC8zhBtwwD8glRpywB8ilRpywC8zhwwBtJeAgl" },
+                { "bag": "TJL", "solves": "v115@9gC8zhi0D8ywRpg0B8zwglRpglC8wwllJeAgl" },
+                { "bag": "TOS/TOZ", "solves": "v115@9gC8EeRpD8CeglRpB8ywilRpC8wwzhRpJeAgl" },
+                { "bag": "TSZ", "solves": "v115@9gC8BtywglwhD8BtilwhB8ywR4RpwhC8wwR4wwRpwh?JeAgl" },
+                { "bag": "IJL", "solves": "v115@9gC8hlwhi0whD8glwhRpg0whB8ywwhRpglwhC8wwgl?whilwhJeAgl" },
+                { "bag": "IOS", "solves": "v115@9gC8RpR4ywD8R4RphlB8zhRpwwglC8RpzhglJeAglE?hySFehWRaFeglQagWwhEeCtglwhJeAglAhglAtAegHSaDeR?LjlBeCtwhgWwhEeBtwSBPhWJeAglNhjWPejlJeAglFhhlHe?hlFehWHehWLeAgl" },
+                { "bag": "IOZ", "solves": "v115@9gC8ywhlRpD8wwBtglRpB8zhBtRpC8zhglRpJeAgl" },
+                { "bag": "ISZ", "solves": "v115@9gC8BtQ4zhD8zhhlB8ywR4RpglC8wwBtQ4RpglJeAg?l" },
+                { "bag": "JLO", "solves": "v115@9gC8i0glwhRpD8ilwhRpB8ywg0glwhRpC8wwilwhRp?JeAgl" },
+                { "bag": "JLS", "solves": "v115@9gC8zhilD8i0ilB8ywR4RpglC8wwR4g0RpglJeAgl" },
+                { "bag": "JLZ", "solves": "v115@9gC8Btilh0D8zhhlB8ywglRpg0glC8wwBtRpg0glJe?Agl" },
+                { "bag": "OSZ", "solves": "v115@9gC8BthlwhRpD8BtglwhRpB8ywR4whRpC8wwR4glwh?RpJeAglChwwHehWRexSwwMeAgl" }
+            ]
+        },
+        {
+            "title": "no T + Odd L/J",
+            "bags": [
+                { "bag": "IJO", "solves": "v115@9gC8i0wwwhRpD8glxwwhRpB8ilg0wwwhRpC80hRpJe?Agl" },
+                { "bag": "IJS", "solves": "v115@9gC8i0zhD8R4wwilB8zhxwRpC8R4g0wwglRpJeAgl" },
+                { "bag": "IJZ", "solves": "v115@9gC8BtglzhD8Bti0wwB8zhRpxwC8ilRpg0wwJeAglA?hhWAtxwhlDegWwhSLAPBeRpwhAtglQphWCehlQphWQLAPJe?AglChSLhWEeAPywAtEeAPgWwShlEeAPhlwwAtJeAgl" },
+                { "bag": "ILO", "solves": "v115@9gC80hRpD8hlwwwhRpB8ilxwwhRpC8ilwwwhRpJeAg?l" },
+                { "bag": "ILS", "solves": "v115@9gC8zhglR4D8glRpR4wwB8ilRpglxwC8zhhlwwJeAg?lAhAtwhg0AeQahHDeQahWgHQLwSBeRpAeBtwhgWwSCeAtxh?g0xhwSJeAgl" },
+                { "bag": "ILZ", "solves": "v115@9gC8BtglzhD8BtwwilB8zhxwRpC8ilwwglRpJeAgl" },
+                { "bag": "JOS", "solves": "v115@9gC8i0RphlD8R4RpwwglB8zhRpxwC8R4g0RpwwglJe?Agl" },
+                { "bag": "JOZ", "solves": "v115@9gC8BtglRph0D8BtRpg0wwB8zhRpxwC8ilRpg0wwJe?Agl" },
+                { "bag": "JSZ", "solves": "v115@9gC8Rpwhg0AtR4D8glwhi0wwB8ilwhBtxwC8RpwhAt?R4wwJeAglAhRawwAeglGeglwSxhCehlAeglQaglEexhAewS?hHKeAglAhxhQLIegWQpEehWAegWwhgWEeRaAewwRpKeAgl" },
+                { "bag": "LOS", "solves": "v115@9gC8RpglRpR4D8glzhwwB8jlRpxwC8RphlR4wwJeAg?lChQpHeQpAthlwhwSBeVaxSEeQpCewSJeAglAhRawSglgWB?PDewSAeglgWxhBeyhg0wwQaxhCeQaAtglQpgHAPwhJeAglD?hglg0GexSAtDeSagHgWAtFeQLAeglAtLeAgl" },
+                { "bag": "LOZ", "solves": "v115@9gC8BtglRphlD8BtRpwwglB8zhRpxwC8ilRpwwglJe?Agl" },
+                { "bag": "LSZ", "solves": "v115@9gC8RpwhBthlD8glwhwwBtglB8ilwhxwR4C8Rpwhww?R4glJeAglFhwwHehWRexSwwJeAglAhBtQpwhgWQLEeglQpA?eQpxhBexwglwhAewSBPCeRawhAPxSgHJeAglNhBPhWGeQpH?eAtwhhlJeAgl" }
+            ]
+        },
+        {
+            "title": "T + Odd L/J",
+            "bags": [
+                { "bag": "TIJ", "solves": "v115@9gC8zhh0wwD8glRpg0xwB8ilRpg0xwC8zhywJeAgl" },
+                { "bag": "TIL", "solves": "v115@9gC8zhwwhlD8glRpxwglB8ilRpxwglC8zhywJeAgl" },
+                { "bag": "TJO", "solves": "v115@9gC8ywRph0D8wwglRpg0wwB8zhRpxwC8ilRpg0wwJe?Agl" },
+                { "bag": "TJS", "solves": "v115@9gC8R4wwwhi0D8xwwhRpg0B8R4xwwhRpglC8ywwhil?JeAgl" },
+                { "bag": "TJZ", "solves": "v115@9gC8ywwhi0D8xwwhRpg0B8BtxwwhRpglC8Btwwwhil?JeAgl" },
+                { "bag": "TLO", "solves": "v115@9gC8ywRphlD8wwglRpwwglB8zhRpxwC8ilRpwwglJe?Agl" },
+                { "bag": "TLS", "solves": "v115@9gC8R4wwwhilD8xwwhilB8R4xwwhRpglC8ywwhRpgl?JeAgl" },
+                { "bag": "TLZ", "solves": "v115@9gC8ywwhilD8xwwhilB8BtxwwhRpglC8BtwwwhRpgl?JeAgl" }
+            ]
+        }
+    ]
+}
